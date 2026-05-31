@@ -1,0 +1,49 @@
+<div class="relative inline-block text-left">
+  <!-- Botón que abre o cierra el menú -->
+  <button
+    type="button"
+    (click)="toggle()"
+    [attr.aria-expanded]="open()"
+    aria-haspopup="listbox"
+    aria-label="Idioma de las descripciones del clima"
+    class="flex items-center gap-2 rounded-full border border-coral-200 bg-white/80 px-3 py-2.5
+           text-sm font-semibold text-stone-700 shadow-soft transition
+           hover:border-coral-300 hover:bg-white focus:outline-none focus:ring-2 focus:ring-coral-200 sm:px-4"
+  >
+    <lucide-icon name="globe" [size]="18" class="text-coral-500"></lucide-icon>
+    <!-- El nombre del idioma se oculta en móvil; queda el globo. -->
+    <span class="hidden sm:inline">{{ currentLabel() }}</span>
+    <lucide-icon
+      name="chevron-down"
+      [size]="16"
+      class="text-stone-400 transition"
+      [class.rotate-180]="open()"
+    ></lucide-icon>
+  </button>
+
+  <!-- Menú desplegable. El cierre al hacer clic fuera lo gestiona el
+       HostListener('document:click') del componente. -->
+  @if (open()) {
+    <ul
+      role="listbox"
+      class="absolute right-0 z-20 mt-2 w-48 origin-top-right overflow-hidden rounded-card
+             border border-coral-100 bg-white shadow-card"
+    >
+      @for (lang of languages; track lang.code) {
+        <li role="option" [attr.aria-selected]="lang.code === current()">
+          <button
+            type="button"
+            (click)="choose(lang.code)"
+            class="flex w-full items-center gap-3 px-4 py-3 text-left transition hover:bg-coral-50"
+            [class.bg-coral-50]="lang.code === current()"
+          >
+            <span class="flex-1 font-medium text-stone-800">{{ lang.label }}</span>
+            @if (lang.code === current()) {
+              <lucide-icon name="check" [size]="16" class="text-coral-600"></lucide-icon>
+            }
+          </button>
+        </li>
+      }
+    </ul>
+  }
+</div>

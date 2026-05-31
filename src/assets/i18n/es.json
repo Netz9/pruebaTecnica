@@ -1,0 +1,62 @@
+{
+  "app": {
+    "brand": "Clima en Vivo"
+  },
+  "header": {
+    "language": "Idioma del clima",
+    "recentSearches": "Búsquedas recientes"
+  },
+  "dashboard": {
+    "title": "El clima, al instante",
+    "subtitle": "Consulta el clima actual de cualquier ciudad del mundo.",
+    "searchPlaceholder": "Busca una ciudad… (ej. Madrid, Tokyo, Bogotá)",
+    "searchAria": "Buscar ciudad",
+    "empty": "Empieza buscando una ciudad arriba."
+  },
+  "card": {
+    "max": "Máx",
+    "min": "Mín",
+    "feelsLike": "Sensación {{ value }}",
+    "viewDetail": "Ver detalle",
+    "updated": "Actualizado {{ value }}",
+    "pollingHint": "Se actualiza automáticamente cada 45 s"
+  },
+  "detail": {
+    "back": "Volver al dashboard",
+    "temperature": "Temperatura",
+    "metrics": "Métricas detalladas",
+    "wind": "Viento",
+    "gust": "Racha",
+    "humidity": "Humedad",
+    "pressure": "Presión",
+    "cloudiness": "Nubosidad",
+    "visibility": "Visibilidad",
+    "rain1h": "Lluvia (1h)",
+    "snow1h": "Nieve (1h)",
+    "pressureSea": "Presión (mar)",
+    "pressureGround": "Presión (suelo)",
+    "sunrise": "Amanecer",
+    "sunset": "Atardecer",
+    "feelsLike": "Sensación {{ value }}",
+    "max": "Máx {{ value }}",
+    "min": "Mín {{ value }}",
+    "location": "Ubicación",
+    "coords": "Latitud {{ lat }} · Longitud {{ lon }}",
+    "viewOnMap": "Ver en Google Maps"
+  },
+  "time": {
+    "justNow": "hace un momento",
+    "seconds": "hace {{ value }} s",
+    "minutes": "hace {{ value }} min",
+    "hours": "hace {{ value }} h"
+  },
+  "errors": {
+    "offline": "No hay conexión. Revisa tu red e inténtalo de nuevo.",
+    "invalidKey": "La API Key no es válida o aún no está activa.",
+    "notFound": "No encontramos esa ciudad. Revisa el nombre e inténtalo otra vez.",
+    "tooMany": "Demasiadas peticiones. Espera un momento e inténtalo de nuevo.",
+    "generic": "Ocurrió un error al consultar el clima. Inténtalo más tarde.",
+    "cityNotInState": "Esa ciudad no está disponible. Búscala primero para ver su detalle.",
+    "pageNotFound": "La página que buscas no existe. Te llevamos al inicio."
+  }
+}

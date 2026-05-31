@@ -1,0 +1,15 @@
+<div class="relative">
+  <span class="pointer-events-none absolute left-5 top-1/2 -translate-y-1/2 text-coral-400">
+    <lucide-icon name="search" [size]="22"></lucide-icon>
+  </span>
+  <input
+    [formControl]="control"
+    type="text"
+    autocomplete="off"
+    [placeholder]="'dashboard.searchPlaceholder' | translate"
+    [attr.aria-label]="'dashboard.searchAria' | translate"
+    class="w-full rounded-full border border-coral-200 bg-white py-4 pl-14 pr-5 text-lg
+           text-stone-800 shadow-card outline-none transition
+           placeholder:text-stone-400 focus:border-coral-400 focus:ring-4 focus:ring-coral-100"
+  />
+</div>

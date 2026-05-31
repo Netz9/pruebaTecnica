@@ -1,0 +1,62 @@
+{
+  "app": {
+    "brand": "Live Weather"
+  },
+  "header": {
+    "language": "Weather language",
+    "recentSearches": "Recent searches"
+  },
+  "dashboard": {
+    "title": "Weather, instantly",
+    "subtitle": "Check the current weather of any city in the world.",
+    "searchPlaceholder": "Search a city… (e.g. Madrid, Tokyo, Bogotá)",
+    "searchAria": "Search city",
+    "empty": "Start by searching a city above."
+  },
+  "card": {
+    "max": "High",
+    "min": "Low",
+    "feelsLike": "Feels like {{ value }}",
+    "viewDetail": "View detail",
+    "updated": "Updated {{ value }}",
+    "pollingHint": "Auto-refreshes every 45 s"
+  },
+  "detail": {
+    "back": "Back to dashboard",
+    "temperature": "Temperature",
+    "metrics": "Detailed metrics",
+    "wind": "Wind",
+    "gust": "Gust",
+    "humidity": "Humidity",
+    "pressure": "Pressure",
+    "cloudiness": "Cloudiness",
+    "visibility": "Visibility",
+    "rain1h": "Rain (1h)",
+    "snow1h": "Snow (1h)",
+    "pressureSea": "Pressure (sea)",
+    "pressureGround": "Pressure (ground)",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "feelsLike": "Feels like {{ value }}",
+    "max": "High {{ value }}",
+    "min": "Low {{ value }}",
+    "location": "Location",
+    "coords": "Latitude {{ lat }} · Longitude {{ lon }}",
+    "viewOnMap": "View on Google Maps"
+  },
+  "time": {
+    "justNow": "just now",
+    "seconds": "{{ value }} s ago",
+    "minutes": "{{ value }} min ago",
+    "hours": "{{ value }} h ago"
+  },
+  "errors": {
+    "offline": "No connection. Check your network and try again.",
+    "invalidKey": "The API Key is invalid or not active yet.",
+    "notFound": "We couldn't find that city. Check the name and try again.",
+    "tooMany": "Too many requests. Wait a moment and try again.",
+    "generic": "Something went wrong fetching the weather. Try again later.",
+    "cityNotInState": "That city is not available. Search for it first to see its detail.",
+    "pageNotFound": "The page you are looking for does not exist. Taking you home."
+  }
+}

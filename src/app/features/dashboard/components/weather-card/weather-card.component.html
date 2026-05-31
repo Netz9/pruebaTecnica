@@ -1,0 +1,77 @@
+<article
+  class="overflow-hidden rounded-card bg-white shadow-card transition hover:shadow-lg"
+  aria-live="polite"
+>
+  <!-- Franja superior con degradado cálido: ciudad mas icono del clima -->
+  <div class="bg-gradient-to-br from-coral-400 via-coral-500 to-amber-400 px-5 py-6 text-white sm:px-8 sm:py-7">
+    <div class="flex items-center justify-between gap-4">
+      <div class="min-w-0">
+        <h2 class="truncate font-display text-2xl font-bold sm:text-3xl">{{ weather.city }}</h2>
+        <p class="text-sm font-medium uppercase tracking-widest text-white/70">
+          {{ weather.country }}
+        </p>
+        <p class="mt-2 text-base capitalize text-white/90 sm:text-lg">{{ weather.description }}</p>
+      </div>
+      <lucide-icon
+        [name]="weather.conditionId | weatherLucide"
+        [size]="64"
+        [strokeWidth]="1.5"
+        class="shrink-0 text-white drop-shadow sm:hidden"
+      ></lucide-icon>
+      <lucide-icon
+        [name]="weather.conditionId | weatherLucide"
+        [size]="80"
+        [strokeWidth]="1.5"
+        class="hidden shrink-0 text-white drop-shadow sm:block"
+      ></lucide-icon>
+    </div>
+  </div>
+
+  <!-- Cuerpo blanco: temperatura mas métricas -->
+  <div class="px-5 py-6 sm:px-8 sm:py-7">
+    <div class="flex items-start gap-1">
+      <span class="font-display text-6xl font-bold leading-none text-stone-800 sm:text-7xl">
+        {{ weather.temp | temperature: 'C':false }}
+      </span>
+      <span class="mt-1 text-2xl font-semibold text-coral-500 sm:text-3xl">C</span>
+    </div>
+
+    <div class="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-base">
+      <span class="flex items-center gap-1.5 font-semibold text-coral-600">
+        <lucide-icon name="thermometer-sun" [size]="18"></lucide-icon>
+        {{ weather.tempMax | temperature }}
+      </span>
+      <span class="flex items-center gap-1.5 font-semibold text-amber-600">
+        <lucide-icon name="thermometer-snowflake" [size]="18"></lucide-icon>
+        {{ weather.tempMin | temperature }}
+      </span>
+      <span class="flex items-center gap-1.5 text-stone-400">
+        <lucide-icon name="thermometer" [size]="18"></lucide-icon>
+        {{ 'card.feelsLike' | translate: { value: (weather.feelsLike | temperature) } }}
+      </span>
+    </div>
+
+    <div class="mt-7 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <a
+        [routerLink]="['/detalle', weather.id]"
+        class="inline-flex items-center gap-2 rounded-full bg-stone-800 px-6 py-3 font-semibold
+               text-white transition hover:bg-stone-900 focus:outline-none focus:ring-2 focus:ring-coral-300"
+      >
+        {{ 'card.viewDetail' | translate }}
+        <lucide-icon name="compass" [size]="18"></lucide-icon>
+      </a>
+
+      <!-- Indicador discreto de frescura de los datos del polling. -->
+      <span
+        class="flex items-center gap-1.5 text-xs text-stone-400"
+        [title]="'card.pollingHint' | translate"
+      >
+        <span class="relative flex h-2 w-2">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+        </span>
+        {{ 'card.updated' | translate: { value: (weather.updatedAt | relativeTime: now() : uiLang()) } }}
+      </span>
+    </div>
+  </div>
+</article>

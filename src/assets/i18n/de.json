@@ -1,0 +1,62 @@
+{
+  "app": {
+    "brand": "Wetter Live"
+  },
+  "header": {
+    "language": "Wettersprache",
+    "recentSearches": "Letzte Suchen"
+  },
+  "dashboard": {
+    "title": "Das Wetter, sofort",
+    "subtitle": "Prüfe das aktuelle Wetter jeder Stadt der Welt.",
+    "searchPlaceholder": "Stadt suchen… (z. B. Madrid, Tokyo, Bogotá)",
+    "searchAria": "Stadt suchen",
+    "empty": "Suche oben nach einer Stadt."
+  },
+  "card": {
+    "max": "Max",
+    "min": "Min",
+    "feelsLike": "Gefühlt {{ value }}",
+    "viewDetail": "Details ansehen",
+    "updated": "Aktualisiert {{ value }}",
+    "pollingHint": "Aktualisiert sich automatisch alle 45 s"
+  },
+  "detail": {
+    "back": "Zurück zum Dashboard",
+    "temperature": "Temperatur",
+    "metrics": "Detaillierte Werte",
+    "wind": "Wind",
+    "gust": "Böe",
+    "humidity": "Luftfeuchtigkeit",
+    "pressure": "Luftdruck",
+    "cloudiness": "Bewölkung",
+    "visibility": "Sichtweite",
+    "rain1h": "Regen (1h)",
+    "snow1h": "Schnee (1h)",
+    "pressureSea": "Druck (Meer)",
+    "pressureGround": "Druck (Boden)",
+    "sunrise": "Sonnenaufgang",
+    "sunset": "Sonnenuntergang",
+    "feelsLike": "Gefühlt {{ value }}",
+    "max": "Max {{ value }}",
+    "min": "Min {{ value }}",
+    "location": "Standort",
+    "coords": "Breite {{ lat }} · Länge {{ lon }}",
+    "viewOnMap": "Auf Google Maps ansehen"
+  },
+  "time": {
+    "justNow": "gerade eben",
+    "seconds": "vor {{ value }} s",
+    "minutes": "vor {{ value }} Min",
+    "hours": "vor {{ value }} Std"
+  },
+  "errors": {
+    "offline": "Keine Verbindung. Prüfe dein Netzwerk und versuche es erneut.",
+    "invalidKey": "Der API-Schlüssel ist ungültig oder noch nicht aktiv.",
+    "notFound": "Stadt nicht gefunden. Prüfe den Namen und versuche es erneut.",
+    "tooMany": "Zu viele Anfragen. Warte kurz und versuche es erneut.",
+    "generic": "Beim Abrufen des Wetters ist ein Fehler aufgetreten. Versuche es später.",
+    "cityNotInState": "Diese Stadt ist nicht verfügbar. Suche sie zuerst, um die Details zu sehen.",
+    "pageNotFound": "Die gesuchte Seite existiert nicht. Zurück zur Startseite."
+  }
+}

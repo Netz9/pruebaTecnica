@@ -1,0 +1,62 @@
+{
+  "app": {
+    "brand": "Meteo in Diretta"
+  },
+  "header": {
+    "language": "Lingua del meteo",
+    "recentSearches": "Ricerche recenti"
+  },
+  "dashboard": {
+    "title": "Il meteo, all'istante",
+    "subtitle": "Controlla il meteo attuale di qualsiasi città del mondo.",
+    "searchPlaceholder": "Cerca una città… (es. Madrid, Tokyo, Bogotá)",
+    "searchAria": "Cerca città",
+    "empty": "Inizia cercando una città qui sopra."
+  },
+  "card": {
+    "max": "Max",
+    "min": "Min",
+    "feelsLike": "Percepita {{ value }}",
+    "viewDetail": "Vedi dettagli",
+    "updated": "Aggiornato {{ value }}",
+    "pollingHint": "Si aggiorna automaticamente ogni 45 s"
+  },
+  "detail": {
+    "back": "Torna alla dashboard",
+    "temperature": "Temperatura",
+    "metrics": "Metriche dettagliate",
+    "wind": "Vento",
+    "gust": "Raffica",
+    "humidity": "Umidità",
+    "pressure": "Pressione",
+    "cloudiness": "Nuvolosità",
+    "visibility": "Visibilità",
+    "rain1h": "Pioggia (1h)",
+    "snow1h": "Neve (1h)",
+    "pressureSea": "Pressione (mare)",
+    "pressureGround": "Pressione (suolo)",
+    "sunrise": "Alba",
+    "sunset": "Tramonto",
+    "feelsLike": "Percepita {{ value }}",
+    "max": "Max {{ value }}",
+    "min": "Min {{ value }}",
+    "location": "Posizione",
+    "coords": "Latitudine {{ lat }} · Longitudine {{ lon }}",
+    "viewOnMap": "Vedi su Google Maps"
+  },
+  "time": {
+    "justNow": "proprio ora",
+    "seconds": "{{ value }} s fa",
+    "minutes": "{{ value }} min fa",
+    "hours": "{{ value }} h fa"
+  },
+  "errors": {
+    "offline": "Nessuna connessione. Controlla la rete e riprova.",
+    "invalidKey": "La API Key non è valida o non è ancora attiva.",
+    "notFound": "Città non trovata. Controlla il nome e riprova.",
+    "tooMany": "Troppe richieste. Attendi un momento e riprova.",
+    "generic": "Si è verificato un errore nel recupero del meteo. Riprova più tardi.",
+    "cityNotInState": "Questa città non è disponibile. Cercala prima per vederne il dettaglio.",
+    "pageNotFound": "La pagina che cerchi non esiste. Ti riportiamo alla home."
+  }
+}

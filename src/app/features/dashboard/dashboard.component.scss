@@ -1,0 +1,18 @@
+:host {
+  display: block;
+}
+
+// Animación de respiración para el skeleton de carga.
+.skeleton {
+  animation: skeleton-breathe 1.4s ease-in-out infinite;
+}
+
+@keyframes skeleton-breathe {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}

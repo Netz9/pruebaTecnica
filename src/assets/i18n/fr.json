@@ -1,0 +1,62 @@
+{
+  "app": {
+    "brand": "Météo en Direct"
+  },
+  "header": {
+    "language": "Langue de la météo",
+    "recentSearches": "Recherches récentes"
+  },
+  "dashboard": {
+    "title": "La météo, en un instant",
+    "subtitle": "Consultez la météo actuelle de n'importe quelle ville du monde.",
+    "searchPlaceholder": "Rechercher une ville… (ex. Madrid, Tokyo, Bogotá)",
+    "searchAria": "Rechercher une ville",
+    "empty": "Commencez par rechercher une ville ci-dessus."
+  },
+  "card": {
+    "max": "Max",
+    "min": "Min",
+    "feelsLike": "Ressenti {{ value }}",
+    "viewDetail": "Voir le détail",
+    "updated": "Mis à jour {{ value }}",
+    "pollingHint": "Mise à jour automatique toutes les 45 s"
+  },
+  "detail": {
+    "back": "Retour au tableau de bord",
+    "temperature": "Température",
+    "metrics": "Métriques détaillées",
+    "wind": "Vent",
+    "gust": "Rafale",
+    "humidity": "Humidité",
+    "pressure": "Pression",
+    "cloudiness": "Nébulosité",
+    "visibility": "Visibilité",
+    "rain1h": "Pluie (1h)",
+    "snow1h": "Neige (1h)",
+    "pressureSea": "Pression (mer)",
+    "pressureGround": "Pression (sol)",
+    "sunrise": "Lever du soleil",
+    "sunset": "Coucher du soleil",
+    "feelsLike": "Ressenti {{ value }}",
+    "max": "Max {{ value }}",
+    "min": "Min {{ value }}",
+    "location": "Localisation",
+    "coords": "Latitude {{ lat }} · Longitude {{ lon }}",
+    "viewOnMap": "Voir sur Google Maps"
+  },
+  "time": {
+    "justNow": "à l'instant",
+    "seconds": "il y a {{ value }} s",
+    "minutes": "il y a {{ value }} min",
+    "hours": "il y a {{ value }} h"
+  },
+  "errors": {
+    "offline": "Pas de connexion. Vérifiez votre réseau et réessayez.",
+    "invalidKey": "La clé API est invalide ou pas encore active.",
+    "notFound": "Ville introuvable. Vérifiez le nom et réessayez.",
+    "tooMany": "Trop de requêtes. Patientez un moment et réessayez.",
+    "generic": "Une erreur est survenue. Réessayez plus tard.",
+    "cityNotInState": "Cette ville n'est pas disponible. Recherchez-la d'abord pour voir le détail.",
+    "pageNotFound": "La page que vous cherchez n'existe pas. Retour à l'accueil."
+  }
+}

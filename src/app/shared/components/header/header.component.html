@@ -1,0 +1,25 @@
+<header
+  class="sticky top-0 z-30 border-b border-coral-100/60 bg-cream/80 backdrop-blur-md"
+>
+  <div class="mx-auto flex max-w-5xl items-center justify-between gap-2 px-4 py-3 sm:gap-4 sm:px-6">
+    <!-- Marca -->
+    <a routerLink="/" class="group flex shrink-0 items-center gap-2.5">
+      <span
+        class="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br
+               from-coral-400 to-amber-400 text-white shadow-soft transition group-hover:scale-105"
+      >
+        <lucide-icon name="sun-medium" [size]="22"></lucide-icon>
+      </span>
+      <!-- El nombre se oculta en móvil para dejar sitio a las acciones. -->
+      <span class="hidden font-display text-xl font-bold tracking-tight text-stone-800 sm:inline">
+        {{ 'app.brand' | translate }}
+      </span>
+    </a>
+
+    <!-- Acciones del header: historial de búsquedas y selector de idioma -->
+    <div class="flex items-center gap-2 sm:gap-3">
+      <app-search-history />
+      <app-language-selector />
+    </div>
+  </div>
+</header>

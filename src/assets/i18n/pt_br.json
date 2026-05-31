@@ -1,0 +1,62 @@
+{
+  "app": {
+    "brand": "Clima ao Vivo"
+  },
+  "header": {
+    "language": "Idioma do clima",
+    "recentSearches": "Buscas recentes"
+  },
+  "dashboard": {
+    "title": "O clima, na hora",
+    "subtitle": "Consulte o clima atual de qualquer cidade do mundo.",
+    "searchPlaceholder": "Busque uma cidade… (ex. Madrid, Tokyo, Bogotá)",
+    "searchAria": "Buscar cidade",
+    "empty": "Comece buscando uma cidade acima."
+  },
+  "card": {
+    "max": "Máx",
+    "min": "Mín",
+    "feelsLike": "Sensação {{ value }}",
+    "viewDetail": "Ver detalhes",
+    "updated": "Atualizado {{ value }}",
+    "pollingHint": "Atualiza automaticamente a cada 45 s"
+  },
+  "detail": {
+    "back": "Voltar ao painel",
+    "temperature": "Temperatura",
+    "metrics": "Métricas detalhadas",
+    "wind": "Vento",
+    "gust": "Rajada",
+    "humidity": "Umidade",
+    "pressure": "Pressão",
+    "cloudiness": "Nebulosidade",
+    "visibility": "Visibilidade",
+    "rain1h": "Chuva (1h)",
+    "snow1h": "Neve (1h)",
+    "pressureSea": "Pressão (mar)",
+    "pressureGround": "Pressão (solo)",
+    "sunrise": "Nascer do sol",
+    "sunset": "Pôr do sol",
+    "feelsLike": "Sensação {{ value }}",
+    "max": "Máx {{ value }}",
+    "min": "Mín {{ value }}",
+    "location": "Localização",
+    "coords": "Latitude {{ lat }} · Longitude {{ lon }}",
+    "viewOnMap": "Ver no Google Maps"
+  },
+  "time": {
+    "justNow": "agora mesmo",
+    "seconds": "há {{ value }} s",
+    "minutes": "há {{ value }} min",
+    "hours": "há {{ value }} h"
+  },
+  "errors": {
+    "offline": "Sem conexão. Verifique sua rede e tente novamente.",
+    "invalidKey": "A API Key é inválida ou ainda não está ativa.",
+    "notFound": "Não encontramos essa cidade. Verifique o nome e tente novamente.",
+    "tooMany": "Muitas requisições. Aguarde um momento e tente novamente.",
+    "generic": "Ocorreu um erro ao consultar o clima. Tente mais tarde.",
+    "cityNotInState": "Essa cidade não está disponível. Busque-a primeiro para ver o detalhe.",
+    "pageNotFound": "A página que você procura não existe. Levando você ao início."
+  }
+}

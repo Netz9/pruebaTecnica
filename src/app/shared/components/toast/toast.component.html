@@ -1,0 +1,29 @@
+@if (current(); as toast) {
+  <div
+    role="alert"
+    class="toast fixed right-4 top-20 z-50 flex max-w-sm items-start gap-3 rounded-card
+           border bg-white px-4 py-3 shadow-card"
+    [class.border-coral-200]="toast.type === 'error'"
+    [class.border-stone-200]="toast.type === 'info'"
+  >
+    <span
+      class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full"
+      [class.bg-coral-100]="toast.type === 'error'"
+      [class.text-coral-600]="toast.type === 'error'"
+      [class.bg-stone-100]="toast.type === 'info'"
+      [class.text-stone-600]="toast.type === 'info'"
+    >
+      <lucide-icon [name]="toast.type === 'error' ? 'triangle-alert' : 'info'" [size]="16"></lucide-icon>
+    </span>
+    <p class="flex-1 text-sm text-stone-700">{{ toast.messageKey | translate }}</p>
+    <button
+      type="button"
+      (click)="close()"
+      class="-m-2 inline-flex items-center justify-center rounded-full p-2 text-stone-400
+             transition hover:text-stone-600"
+      aria-label="Cerrar"
+    >
+      <lucide-icon name="x" [size]="16"></lucide-icon>
+    </button>
+  </div>
+}
